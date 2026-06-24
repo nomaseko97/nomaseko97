@@ -76,6 +76,14 @@ I am focused on strengthening my practical knowledge in:
 
 * LinkedIn: [Nomaseko Mahlangu](https://www.linkedin.com/in/nomaseko-mahlangu-0b4171178/)
 * Email: `nomasekomahlangu@gmail.com`
+* See my portfolio here:https://nomasekomahlangu.lovable.app
+* 
+
+  
+  
+  
+  
+  
 
 ---
 
