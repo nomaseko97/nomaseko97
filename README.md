@@ -30,7 +30,33 @@ I am an IT graduate with hands-on experience in data engineering, software devel
 `Visual Studio` · `Attunity Server` · `Server Monitoring` · `Backups` · `Patch Management` · `Email Administration`
 
 ---
+##Projects
+GamePulse AI – Gaming Sentiment Analytics
+Technologies: Python • AI • SQL • Dashboard Development
 
+Developed an AI-powered sentiment analysis platform that processes player chat and classifies emotions.
+
+Built an analytics dashboard featuring player reputation scores, toxicity monitoring and AI-generated insights.
+
+GitHub:
+https://github.com/nomaseko97/gamepulse-insights
+
+Live Demo:
+https://gamepulse-ai-harmony.lovable.app
+
+⸻
+VisualReads AI
+Technologies: Python • Generative AI • Prompt Engineering
+
+Developed an AI application that transforms text into engaging visual content using Generative AI.
+
+Created reusable prompt workflows to automate AI-assisted content generation.
+
+Live Demo:
+https://visualreadss.lovable.app
+GitHub - nomaseko97/gamepulse-insights
+Contribute to nomaseko97/gamepulse-insights development by creating an account on GitHub.
+ 
 ## 💼 Experience Highlights
 
 ### Data Engineer Learner — Standard Bank
